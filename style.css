@@ -1,0 +1,34 @@
+body{
+    margin: 0;
+padding: 0;
+width: 100%;
+height: 100%;
+box-sizing: border-box;
+background-color: white;
+}
+.carousel-item img {
+    height: 450px; 
+    object-fit: cover;
+  }
+  header{
+    font-size: large;
+    font-weight: 100;
+  background:burlywood;
+   padding-top: 5px;
+   margin-top: 20px;
+   
+  }
+  header li a {
+   
+    text-decoration: none;
+  }
+  header .nav {
+  
+    justify-content: center;
+  }
+  .nav-link {
+    color:black !important;
+  }
+  checkout page{
+    background-color: brown;
+  }
